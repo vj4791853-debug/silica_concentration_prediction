@@ -28,17 +28,17 @@ The original dataset is not included in this repository because of its large siz
 
 ## Project Structure
 ml-silica-impurity-prediction/
--├── notebook
--│   └── ML_Regression(silica_impurity_prediction).ipynb   # EDA, skewness/outlier analysis, residual diagnostics & modeling
--├── src/
--│   ├── _init_.py                   # Marks src/ as a Python package
--│   ├── preprocessing.py              # Data cleaning, leakage removal, and feature aggregation
--│   ├── train.py                      # Trains DecisionTreeRegressor and saves model.joblib
--│   └── predict.py                    # Runs single/batch inference and triggers >3.0% impurity alerts
--├── artifacts/
--│   └── silica_model.joblib                  # Saved DecisionTreeRegressor model (< 100 MB)
--├── app.py                            # Interactive Streamlit dashboard for live & batch predictions
--├── requirements.txt                  # Python dependencies
--└── README.md                         # Project documentation
+├── notebook
+│   └── ML_Regression(silica_impurity_prediction).ipynb                # EDA, skewness/outlier analysis, residual diagnostics & modeling
+├── src/
+│   ├── _init_.py                                                      # Marks src/ as a Python package
+│   ├── preprocessing.py                                               # Data cleaning, leakage removal, and feature aggregation
+│   ├── train.py                                                       # Trains DecisionTreeRegressor and saves model.joblib
+│   └── predict.py                                                     # Runs single/batch inference and triggers >3.0% impurity alerts
+├── artifacts/
+│   └── silica_model.joblib                                            # Saved DecisionTreeRegressor model (< 100 MB)
+├── app.py                                                             # Interactive Streamlit dashboard for live & batch predictions
+├── requirements.txt                                                   # Python dependencies
+└── README.md                                                          # Project documentation
 
 
