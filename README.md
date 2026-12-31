@@ -2,8 +2,9 @@
 
 An end-to-end machine learning regression project that predicts **% Silica Concentrate** in iron ore processing using chemical and flotation plant measurements. The project includes data preprocessing, feature engineering, model evaluation, and an interactive Streamlit application with threshold-based quality alerts.
 
-##Live Demo 
+Live Demo 
 [view live application](https://vj4791853-debug-silica-concentration-prediction-app-83jsgq.streamlit.app/)
+
 ## Project Objective
 
 - Predict silica concentration using operational and chemical measurements.
