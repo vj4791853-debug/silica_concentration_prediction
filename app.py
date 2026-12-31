@@ -8,7 +8,7 @@ st.set_page_config(
     page_title="Silica Concentration Prediction",page_icon="🏭",layout="centered")
 
 # Load model
-model = joblib.load("artifacts/silica_model.joblib")
+model = joblib.load("Artifacts/silica_model.joblib")
 
 THRESHOLD = 3.0
 
